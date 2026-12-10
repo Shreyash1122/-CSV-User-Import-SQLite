@@ -55,14 +55,3 @@ Table: `users`
 | name | TEXT | User's name |
 | email | TEXT | Required unique email address |
 
-## Assumptions and limitations
-
-- The input CSV must have columns named `name` and `email`.
-- Email checking is intentionally basic; it checks for a non-empty value
-  containing `@`, not full email-address validity.
-- Email addresses are converted to lowercase before saving.
-- Duplicate emails are skipped. The first record already stored is kept.
-- The sample CSV contains fictional example records.
-
-For a production import tool, I would add stronger email validation, a detailed
-error report file, automated tests, and a preview step before importing data.
